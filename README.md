@@ -13,7 +13,7 @@ proposed website architecture for The Future Founders Co.
 
 ## Live Website
 
-[View Website Architecture](YOUR_VERCEL_URL)
+[View Website Architecture](https://websiteplanning.vercel.app)
 
 ## Tech Stack
 

@@ -1,0 +1,81 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #222;
+    margin: 30px;
+}
+
+h1 {
+    text-align: center;
+    color: #345c39;
+}
+
+h2 {
+    color: #345c39;
+}
+
+hr {
+    border: 1px solid #ddd;
+    margin: 25px 0;
+}
+
+/* Mermaid Diagram */
+
+#diagram {
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 20px;
+    overflow: auto;
+}
+
+/* Suggestions */
+
+input, select, textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+textarea {
+    width: 100%;
+    max-width: 500px;
+    height: 100px;
+}
+
+button {
+    background-color: #345c39;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #254529;
+}
+
+/* Comments */
+
+#comments {
+    margin-top: 20px;
+}
+
+.comment {
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+/* Mermaid Source Code */
+
+pre {
+    background-color: #eaeaea;
+    padding: 20px;
+    border-radius: 5px;
+    overflow: auto;
+    font-size: 14px;
+}

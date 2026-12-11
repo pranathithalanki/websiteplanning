@@ -1,94 +1,55 @@
+# FFC Website Planning
 
-```mermaid
----
-config:
-  layout: elk
-  theme: neutral
----
-flowchart TB
+A collaborative platform for reviewing and refining the
+proposed website architecture for The Future Founders Co.
 
-    LOAD[Animated Loading Screen] --> A[Homepage]
-    A --> B["FFC Introduction<br>Mission, Vision and Positioning"]
-    B --> C["Partners<br>Indian and International Logo Marquees"]
-    C --> D["Bootcamps<br>Photographs and Learning Outcomes"]
-    D --> E[Engage with Us]
-    E --> J["ISS / Startathon<br>Introduction and Experience"]
-    J --> K[Mentors]
-    K --> L[Rant Box]
-    L --> M[Advisory Board]
-    M --> N["Stay Curious"]
-    N --> O[Invite FFC to Campus]
-    O --> P[Team behind FFC]
-    P --> Q[Contact Us]
+## Features
 
-    subgraph S1["Bootcamp Page"]
-        BC1[Types and Activities]
-        BC2[Previous Bootcamps]
-        BC3[Outcomes and Testimonials]
-    end
-    D -.-> S1
+- Interactive Mermaid website architecture diagram.
+- View and copy the Mermaid source code.
+- Submit anonymous, section-specific suggestions.
+- View previously submitted suggestions.
+- Access the latest website architecture through a single URL.
 
-    subgraph S2["Interactive Experiences"]
-        F[Card Game]
-        G[InnoQuiz]
-        H[Startup Slot Machine]
-        I[Career Climate Quiz]
-    end
-    E -.-> S2
+## Live Website
 
-    subgraph S3["Dedicated ISS Page"]
-        ISS1[About ISS]
-        ISS2[Projects]
-        ISS3[Pedagogy]
-        ISS4[Past Winners]
-        ISS5[Media]
-        ISS6[Reports]
-    end
-    J -.-> S3
+[View Website Architecture](YOUR_VERCEL_URL)
 
-    subgraph S4["Global Mentor Network"]
-        MG[Interactive Globe]
-        MC[Mentor Carousel]
-        MP[Mentor Profiles]
-        MG --> MP
-        MC --> MP
-    end
-    K -.-> S4
+## Tech Stack
 
-    subgraph S5["Rant Box"]
-        R1[Select Category]
-        R2[Submit Rant]
-        R3[Moderation - TBD]
-        R4[Community Feed]
-        R5[Featured Rants]
-        R1 --> R2 --> R3 --> R4
-        R4 --> R5
-    end
-    L -.-> S5
+- HTML
+- CSS
+- JavaScript
+- Mermaid.js
+- Supabase
+- Vercel
 
-    subgraph S6["Knowledge and Resources"]
-        N1[Blogs]
-        N2[Podcasts]
-        N3[News and Articles]
-        N4[Books and Resources]
-        N5[Suggest a Resource]
-    end
-    N -.-> S6
+## Project Structure
 
-    subgraph S7["Campus Engagement Page"]
-        V1[Available Programmes]
-        V2[Institutional and Student Benefits]
-        V3[Previous Engagements]
-        V4[Testimonials and FAQs]
-        V5[Enquiry Form]
-        V6[Follow-up - TBD]
-        V5 --> V6
-    end
-    O -.-> S7
+- index.html - Website structure
+- style.css - Website styling
+- script.js - Diagram rendering and suggestion handling
+- architecture.mmd - Mermaid source code
 
-    classDef main fill:#e8efdf,stroke:#82936c,color:#222
-    classDef primary fill:#d4e5ca,stroke:#52734d,stroke-width:3px,color:#222
+## Running Locally
 
-    class LOAD,A,B,C,D,E,J,K,L,M,N,P,Q main
-    class O primary
-    ```
+Run the following command in the project directory:
+
+    python -m http.server 8000
+
+Open http://localhost:8000 in your browser.
+
+## Updating the Architecture
+
+Modify the architecture.mmd file and push the changes
+to GitHub. Vercel automatically deploys the updated version.
+
+## Feedback
+
+Suggestions can be submitted directly through the website.
+All suggestions are anonymous and stored in Supabase.
+
+## Project Status
+
+Website information architecture under review.
+The proposed structure is subject to feedback and revisions.

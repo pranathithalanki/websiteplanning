@@ -1,3 +1,5 @@
+
+```mermaid
 ---
 config:
   layout: elk
@@ -89,3 +91,4 @@ flowchart TB
 
     class LOAD,A,B,C,D,E,J,K,L,M,N,P,Q main
     class O primary
+    ```
